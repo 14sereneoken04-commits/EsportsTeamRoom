@@ -104,7 +104,7 @@ public static void main(String [] args) {
 * This starter version does not persist chat history or votes after server shutdown.
 * Add instructor-approved visual design, screenshots, and a dated contribution log before submission.
 
-## SCREENSHOTS for "LOGIN, CHATROOM, MAPVOTING, READINESS AND ERROR!"
+
 
 ## SCREENSHOT for "LOGIN"
 <img width="1915" height="1015" alt="image" src="https://github.com/user-attachments/assets/b646dcc2-fa9a-4427-8043-1dedc339469b" />
