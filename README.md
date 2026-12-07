@@ -105,8 +105,16 @@ public static void main(String [] args) {
 * Add instructor-approved visual design, screenshots, and a dated contribution log before submission.
 
 ## SCREENSHOTS for "LOGIN, CHATROOM, MAPVOTING, READINESS AND ERROR!"
-![Login screen](screenshots/LOGIN.jpg)
-<img width="1917" height="1077" alt="CHATROOM, MAPVOTING AND READINESS" src="https://github.com/user-attachments/assets/bcf834ad-5827-484e-b27c-f826eece736e" />
+
+## SCREENSHOT for "LOGIN"
+<img width="1915" height="1015" alt="image" src="https://github.com/user-attachments/assets/b646dcc2-fa9a-4427-8043-1dedc339469b" />
+
+## SCREENSHOTS for "CHATROOM, MAPVOTING, READINESS"
+<img width="1917" height="1071" alt="image" src="https://github.com/user-attachments/assets/4771ce98-07ce-4872-9714-abfbeb589da7" />
+
+## SCREENSHOT for "ERROR!"
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/63ed2553-5892-4a2a-9b4a-7d07930a5162" />
+
 ![Error message](screenshots/ERROR%21.jpg)
 
 ## ASSISTANCE
