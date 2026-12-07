@@ -115,8 +115,8 @@ public static void main(String [] args) {
 
 ## SCREENSHOT for "ERROR!"
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/63ed2553-5892-4a2a-9b4a-7d07930a5162" />
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/3e24dd10-bf6b-4068-adb0-972d75a8fc94" />
 
-![Error message](screenshots/ERROR%21.jpg)
 
 ## ASSISTANCE
 ** CHATGPT AND CLAUDE AI FOR ASSISTANCE
