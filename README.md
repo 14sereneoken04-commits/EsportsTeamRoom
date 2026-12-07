@@ -17,6 +17,7 @@ TeamEsportRoom
 │   ├── GUI/
 │   │   ├── LoginFrame.java
 │   │   └── ChatRoomFrame.java
+│   │   └── images(1).jpg 
 │   ├── client/
 │   │   └── ChatClient.java
 │   ├── esportsteamroom/
@@ -70,7 +71,7 @@ public static void main(String [] args) {
 
 ## Original features
 
-1. **Map Voting:** players vote for Erangel, Miramar, Sanhok, or Vikendi. Vote counts are shared by the server.
+1. **Map Voting:** players vote for Golden turret, Healing turtle, Revealing wisps, or Flying cloud. Vote counts are shared by the server.
 2. **Team Readiness:** players toggle READY/NOT READY. All clients receive the current team readiness list.
 
 ## Important implementation notes
