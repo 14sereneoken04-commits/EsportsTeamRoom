@@ -23,7 +23,7 @@ public class ChatServer {
     private final Map<String, Boolean> readiness =
             new ConcurrentHashMap<>();
 
-    // Change these names if you want different maps.
+
     private static final Set<String> MAPS = Set.of(
             "HEALING TURLE", "REVEALING WISPS", "GOLDEN TURRET", "FLYING CLOUDS"
     );
